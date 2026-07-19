@@ -1,0 +1,11 @@
+Good Matches Found: 57
+
+"Observation:"
+
+ORB detected and matched features between the normal-light and low-light images, resulting in 57 good matches after applying 
+Lowe's ratio test. These matches were used to estimate the homography using RANSAC. The homography was able to align the two 
+images reasonably well, but the alignment was not perfect. Some parts of the warped image, especially around the face and 
+background shelves, are slightly shifted, causing visible ghosting in the blended results. This is likely because the low-light 
+image contains fewer distinct features and there was a small change in camera position between the two shots. Among the blended 
+images, the 0.7 (normal) and 0.3 (low-light) weighting produced a cleaner and more natural result, while the 0.5, 0.5 blend made 
+the misalignment more noticeable.

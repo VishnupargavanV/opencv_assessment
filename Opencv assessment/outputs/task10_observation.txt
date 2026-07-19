@@ -1,0 +1,26 @@
+"Report"
+
+Camera Calibration Results
+Checkerboard Pattern: 9 × 6 internal corners
+Calibration Images Used: 10
+Images Discarded: 0
+Focal Length (fx): 1016.39
+Focal Length (fy): 1015.88
+Principal Point (cx): 644.37
+Principal Point (cy): 355.35
+Overall Reprojection Error: 0.0335 pixels
+
+"Observation"
+
+I captured 10 checkerboard images using the same camera from different angles, distances, and tilts. The checkerboard corners 
+were detected successfully in all the images using cv2.findChessboardCorners(), and the corner locations were refined with 
+cv2.cornerSubPix(). Since the corners were detected correctly in every image, no images had to be discarded.
+
+After running cv2.calibrateCamera(), I obtained the camera's intrinsic parameters. The focal lengths were fx = 1016.39 and 
+fy = 1015.88, and the principal point was (644.37, 355.35). The overall reprojection error was 0.0335 pixels, which indicates 
+a very accurate calibration because the projected corner points closely matched the detected corners.
+
+I then used the computed camera matrix and distortion coefficients to undistort a photo of my desk. Comparing the original and 
+undistorted images, I noticed that the straight edges near the borders of the image, such as the wall and desk edges, appeared 
+slightly more aligned after correction. The visual difference is subtle because my phone camera already has relatively low lens 
+distortion, but the undistorted image shows improved geometric accuracy, especially near the corners of the frame.

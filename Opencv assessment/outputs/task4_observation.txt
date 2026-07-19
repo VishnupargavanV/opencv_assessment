@@ -1,0 +1,7 @@
+"Observation:"
+
+The bilateral filter preserved the text edges the best while reducing a noticeable amount of Gaussian noise. 
+The mean filter produced the blurriest result because it averages all neighboring pixels. The Gaussian filter removed noise
+more smoothly than the mean filter but still softened the text edges. The median filter reduced some of the noise, but it 
+was not as effective for Gaussian noise as it is for salt-and-pepper noise. Overall, the bilateral filter provided the best 
+balance between noise reduction and maintaining readable text.

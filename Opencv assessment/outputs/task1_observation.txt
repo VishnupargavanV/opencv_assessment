@@ -1,0 +1,7 @@
+"OBSERVATION"
+
+In my low-light photo, the Value (V) channel showed the most detail in the darkest areas of the image. Since the V channel
+represents brightness, it was able to capture small differences in light and shadow that weren't as visible in the other channels.
+The Hue (H) channel lost a lot of detail because there wasn't enough light for the colors to be represented accurately. The 
+Saturation (S) channel also appeared very dark since objects in the shadows had very little color intensity. Overall, the V channel
+gave the clearest view of the darker parts of the photo, making it the most useful channel for this particular image.

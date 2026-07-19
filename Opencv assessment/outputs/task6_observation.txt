@@ -1,0 +1,13 @@
+"Observation"
+
+I first applied Otsu's thresholding to convert the document into a binary image. Then, I applied morphological closing to 
+connect small gaps in the text. Using a 3 × 3 kernel improved the continuity of the characters by filling tiny breaks in 
+the handwritten and printed text. In the cropped word, the "after" image shows thicker and more connected letters than the 
+original thresholded image, making the text more continuous, although a few nearby characters began to merge slightly.
+
+"Kernel Size"
+
+A 3 × 3 kernel worked best for my image because it was large enough to close small gaps in the characters without excessively 
+distorting the text. A smaller kernel (2 × 2) did not noticeably improve broken strokes, while a larger kernel (5 × 5) caused 
+neighboring letters to merge together and made some words less readable. Since the document contains relatively small printed 
+text at this image resolution, the 3 × 3 kernel provided the best balance between connecting characters and preserving readability.

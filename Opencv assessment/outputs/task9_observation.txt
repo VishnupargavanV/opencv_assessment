@@ -1,0 +1,6 @@
+Bug encountered:
+Initially, the output video could not be played correctly because the VideoWriter settings did not match the processed frames. 
+Since Canny edge detection produces a single-channel grayscale image, I first created the VideoWriter as if it were writing color 
+frames. This caused the saved video to appear corrupted or not play correctly. I fixed the issue by creating the VideoWriter with 
+the last parameter set to False, indicating that the output frames are grayscale. After making this change, the output video was 
+saved and played correctly.

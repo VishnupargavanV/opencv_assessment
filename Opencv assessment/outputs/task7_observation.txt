@@ -1,0 +1,9 @@
+Good matches found: 13
+
+"Observation:"
+
+ORB found 13 good feature matches between the two images taken from different angles. The phone and the computer mouse produced 
+the strongest matches because they contain distinctive edges, corners, and textured details that ORB can detect reliably. The 
+wallet produced fewer matches because its surface is relatively plain, while the nailpolish contributed only a small number of 
+matches due to their small size and limited visible features. Overall, ORB was able to match the two images despite the change 
+in viewing angle.

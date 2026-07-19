@@ -1,0 +1,14 @@
+"Observation"
+
+The Haar cascade detector detected 2 faces, even though there is only 1 actual face in the image. The larger bounding box 
+correctly detected my face, while the smaller bounding box around my nose is a false positive.
+
+After zooming into the false positive region, I observed that the nose area contains strong edges and contrast created by 
+the nostrils, shadows, and surrounding facial features. These intensity patterns resemble some of the Haar features that the 
+detector uses for face detection. Since Haar cascades rely on simple contrast-based patterns rather than understanding the entire 
+face, they can sometimes mistake small facial regions for a complete face. The bright lighting and high contrast around the nose 
+likely contributed to this incorrect detection.
+
+Overall, the detector successfully identified the actual face, but it also produced one false positive. This demonstrates one 
+limitation of Haar cascade classifiers—they can occasionally misclassify regions with face-like intensity patterns, especially 
+when strong edges and shadows are present.

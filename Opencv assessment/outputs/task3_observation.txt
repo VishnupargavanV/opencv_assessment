@@ -1,0 +1,21 @@
+Reference number: 80
+
+Rotation angle = 80 × 3 = 240°
+
+Scale factor = 1 + (0 / 10) = 1.0
+
+The objects image was transformed using:
+
+Translation: tx = 80 pixels, ty = 50 pixels
+
+Rotation: 240 degrees
+
+Scaling: 1.0 (no size change)
+
+Affine transform: applied using three source points and three destination points
+
+"Short observation"
+
+After applying the transformations, the translated image shifts position, the rotated image is rotated by 240°, the scale 
+remains unchanged because the factor is 1.0, and the affine transform skews the image based on the chosen control points. 
+These results demonstrate translation, rotation, scaling, and affine transformation using OpenCV.

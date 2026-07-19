@@ -1,0 +1,18 @@
+Part A
+
+Real objects placed: 4
+
+I started with the Canny edge detection thresholds of (50, 150). At these settings, all four objects appeared as clear,
+ closed contours, so I did not need to adjust the thresholds. The final threshold values were (50, 150), and it took 
+ 1 attempt to obtain the correct result.
+
+Part B
+
+Real object count: 4
+
+Detected contour count: 4
+
+Initially, the contour detection missed the nailpolish because the minimum contour area threshold was too high,
+ causing the small object to be filtered out. After lowering the contour area threshold, the nailpolish were detected correctly. 
+ The final contour count matched the actual number of objects placed in the image. The annotated image confirms that each object 
+ is outlined with a separate contour, indicating that the contour detection was successful.
